@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+# large or regenerated files
+data/labels/*.geojson
+data/review/*.csv
+results/*_per_seed.csv

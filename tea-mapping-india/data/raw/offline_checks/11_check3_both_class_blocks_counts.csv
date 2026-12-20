@@ -1,0 +1,4 @@
+region,test_blocks_per_split,both_class_blocks_mean,both_min,both_max,both_tea_pts_mean,both_non_pts_mean,both_tea_min,both_non_min,share_of_test_pts_in_both
+darjeeling,2.0,1.45,1,2,364,287,30,60,0.96
+dibrugarh,12.0,0.85,0,2,51,41,0,0,0.11
+nilgiris,9.0,2.65,1,5,468,270,240,103,0.8

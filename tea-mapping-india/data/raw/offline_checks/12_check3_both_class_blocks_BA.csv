@@ -1,0 +1,5 @@
+region,splits_with_both_class_blocks,own20_BA,full52_BA,diff_mean,diff_SE,own20_better,own20_worse
+overall,20,0.884,0.884,-0.0004,0.0017,8,12
+dibrugarh,13,0.872,0.876,-0.0037,0.0028,3,9
+nilgiris,20,0.897,0.894,0.0037,0.0016,13,6
+darjeeling,20,0.872,0.883,-0.0109,0.005,7,13

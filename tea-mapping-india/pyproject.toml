@@ -1,0 +1,13 @@
+[project]
+name = "tea-mapping"
+version = "0.1.0"
+description = "Tea / non-tea mapping from Sentinel-2, Sentinel-1 and ancillary data (pilot)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

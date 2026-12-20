@@ -1,0 +1,2 @@
+check,answer,evidence
+held-out-year run also held out blocks?,Yes,"blocks shared between test and train+val across all 20 splits = 0; train used 2021-22 rows of train+val blocks, test used 2023 rows of test blocks"

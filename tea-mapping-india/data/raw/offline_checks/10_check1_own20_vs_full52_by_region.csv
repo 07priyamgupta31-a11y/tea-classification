@@ -1,0 +1,5 @@
+region,own20_BA,full52_BA,diff_mean,diff_SE,own20_wins,own20_losses,ties,splits_more_than_0p01_below
+overall,0.9017,0.9034,-0.0017,0.0011,7,12,1,2
+dibrugarh,0.9373,0.9411,-0.0037,0.0013,5,15,0,4
+nilgiris,0.8921,0.8908,0.0012,0.0015,10,10,0,0
+darjeeling,0.876,0.8858,-0.0098,0.0047,7,13,0,10
